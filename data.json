@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T03:15:35-06:00",
+  "updated_at": "2026-12-02T03:17:23-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1411,6 +1411,54 @@
         },
         {
           "date": "2026-11-27",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
+        },
+        {
+          "date": "2026-11-28",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
+        },
+        {
+          "date": "2026-11-29",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
+        },
+        {
+          "date": "2026-11-30",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
+        },
+        {
+          "date": "2026-12-01",
           "spend": 0,
           "impressions": 0,
           "reach": 0,
@@ -4664,6 +4712,54 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-11-28",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
+        },
+        {
+          "date": "2026-11-29",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
+        },
+        {
+          "date": "2026-11-30",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
+        },
+        {
+          "date": "2026-12-01",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -5999,27 +6095,27 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-11-27",
+    "date": "2026-12-01",
     "alertas": [
       {
         "nivel": "rojo",
         "doctor": "Dr. Moreno",
-        "texto": "SIN ACTIVIDAD el 27-nov: $0 de gasto y 0 impresiones. SEXTO dia consecutivo apagada (0 tambien 22-26 nov). Hay campanas en ACTIVE pero ninguna gasta ni entrega. Venia de ~$79.50/dia (20-nov) -> $9.07 (21-nov) -> $0 los ultimos 6 dias. Revisar HOY saldo/metodo de pago y el limite de gasto a nivel cuenta: 6 dias sin trafico es inversion y leads perdidos acumulandose."
+        "texto": "SIN ACTIVIDAD el 01-dic: $0 de gasto y 0 impresiones. DECIMO dia consecutivo apagada (0 del 22-nov al 01-dic; ultimo gasto fue $9.07 el 21-nov). Hay campanas en ACTIVE pero ninguna gasta ni entrega. 10 dias sin trafico = inversion y leads perdidos acumulandose. Revisar HOY saldo/metodo de pago y el limite de gasto a nivel cuenta."
       },
       {
         "nivel": "amarillo",
         "doctor": "Dr. Andrei",
-        "texto": "SIN ACTIVIDAD el 27-nov: $0 de gasto y 0 impresiones. Todo noviembre en ceros, sin campanas activas con gasto. Confirmar si es pausa intencional o reactivar presupuesto."
+        "texto": "SIN ACTIVIDAD el 01-dic: $0 de gasto y 0 impresiones. La cuenta no gasta desde el 03-oct (casi 2 meses). Sin campanas activas con gasto. Confirmar si es pausa intencional o reactivar presupuesto."
       }
     ],
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "Prioridad 1: reactivar la entrega HOY. Van 6 dias en $0 pese a campanas en ACTIVE. Verificar saldo y metodo de pago, el limite de gasto a nivel cuenta y la programacion/presupuesto de 'Campana de trafico'. Era la cuenta con trafico barato (visita al perfil IG a ~$1.30/clic); cada dia apagada es inversion perdida."
+        "texto": "Prioridad 1: reactivar la entrega HOY. Van 10 dias en $0 pese a campanas en ACTIVE. Verificar saldo y metodo de pago, el limite de gasto a nivel cuenta y la programacion/presupuesto de 'Campana de trafico' (visita al perfil IG, ~$1.30/clic). Cada dia apagada es inversion perdida."
       },
       {
         "doctor": "Dr. Andrei",
-        "texto": "Definir estatus de la cuenta: lleva todo noviembre sin gastar. Si debe operar, reactivar presupuesto en una campana prioritaria; si es pausa intencional, documentarlo para dejar de alertar a diario."
+        "texto": "Definir estatus de la cuenta: lleva ~2 meses sin gastar (ultimo gasto 03-oct). Si debe operar, reactivar presupuesto en una campana prioritaria; si es pausa intencional, documentarlo para dejar de alertar a diario."
       }
     ]
   }
