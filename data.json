@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:14:00-06:00",
+  "updated_at": "2026-12-06T03:16:07-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1495,6 +1495,18 @@
         },
         {
           "date": "2026-12-04",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
+        },
+        {
+          "date": "2026-12-05",
           "spend": 0,
           "impressions": 0,
           "reach": 0,
@@ -4832,6 +4844,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-05",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -6167,27 +6191,27 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "alertas": [
       {
         "nivel": "rojo",
         "doctor": "Dr. Moreno",
-        "texto": "SIN ACTIVIDAD el 04-dic: $0 de gasto y 0 impresiones. DECIMOTERCER dia consecutivo apagada (0 del 22-nov al 04-dic; ultimo gasto fue $9.07 el 21-nov). Hay campanas en ACTIVE (Nueva campana de Ventas, Campana de Avatares, Formulario Imagenes, Campana de trafico y varias de Mensajes) pero ninguna gasta ni entrega. 13 dias sin trafico = inversion y leads perdidos acumulandose. Revisar HOY saldo/metodo de pago y el limite de gasto a nivel cuenta."
+        "texto": "SIN ACTIVIDAD el 05-dic: $0 de gasto y 0 impresiones. DECIMOCUARTO día consecutivo apagada (0 del 22-nov al 05-dic; último gasto fue $9.07 el 21-nov). Hay ~22 campañas en ACTIVE (Nueva campaña de Ventas, Campaña de Avatares, Formulario Imagenes, Campaña de tráfico y varias de Mensajes) pero ninguna gasta ni entrega. 14 días sin tráfico = inversión y leads perdidos acumulándose. Revisar HOY saldo/método de pago y el límite de gasto a nivel cuenta."
       },
       {
         "nivel": "amarillo",
         "doctor": "Dr. Andrei",
-        "texto": "SIN ACTIVIDAD el 04-dic: $0 de gasto y 0 impresiones. Ya no tiene campanas activas con gasto; la cuenta no gasta desde el 03-oct (~2 meses). Confirmar si es pausa intencional o reactivar presupuesto."
+        "texto": "SIN ACTIVIDAD el 05-dic: $0 de gasto y 0 impresiones. No tiene campañas activas con gasto; la cuenta no gasta desde el 03-oct (~2 meses). Confirmar si es pausa intencional o reactivar presupuesto."
       }
     ],
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "Prioridad 1: reactivar la entrega HOY. Van 13 dias en $0 pese a campanas en ACTIVE. Verificar saldo y metodo de pago, el limite de gasto a nivel cuenta y la programacion/presupuesto de 'Campana de trafico'. Cada dia apagada es inversion y leads perdidos."
+        "texto": "Prioridad 1: reactivar la entrega HOY. Van 14 días en $0 pese a ~22 campañas en ACTIVE. Verificar saldo y método de pago, el límite de gasto a nivel cuenta y la programación/presupuesto de 'Campaña de tráfico' y 'Nueva campaña de Ventas'. Cada día apagada es inversión y leads perdidos."
       },
       {
         "doctor": "Dr. Andrei",
-        "texto": "Definir estatus de la cuenta: ~2 meses sin gastar (ultimo gasto 03-oct) y sin campanas activas. Si debe operar, reactivar presupuesto en una campana prioritaria; si es pausa intencional, documentarlo para dejar de alertar a diario."
+        "texto": "Definir estatus de la cuenta: ~2 meses sin gastar (último gasto 03-oct) y sin campañas activas. Si debe operar, reactivar presupuesto en una campaña prioritaria; si es pausa intencional, documentarlo para dejar de alertar a diario."
       }
     ]
   }
