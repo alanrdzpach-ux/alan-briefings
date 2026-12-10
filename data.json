@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:15:53-06:00",
+  "updated_at": "2026-12-10T03:16:28-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1552,6 +1552,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-09",
+          "spend": 108.45,
+          "impressions": 2614,
+          "reach": 2504,
+          "clicks": 101,
+          "cpm": 41.49,
+          "ctr": 3.86,
+          "cpc": 1.07,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -2780,6 +2792,23 @@
               "p25": null,
               "p100": null,
               "retencion_completa": null
+            },
+            {
+              "date": "2026-12-09",
+              "spend": 108.45,
+              "resultado": 74,
+              "costo_resultado": 1.47,
+              "impressions": 2614,
+              "clicks": 101,
+              "ctr": 3.86,
+              "frecuencia": 1.04,
+              "link_clicks": 77,
+              "tasa_aterrizaje": null,
+              "plays_3s": 813,
+              "hook_rate": 31.1,
+              "p25": 300,
+              "p100": 27,
+              "retencion_completa": 9.0
             }
           ]
         },
@@ -4928,6 +4957,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-09",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -6263,23 +6304,23 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "alertas": [
       {
-        "nivel": "rojo",
+        "nivel": "amarillo",
         "doctor": "Dr. Moreno",
-        "texto": "SIN ACTIVIDAD el 08-dic: $0 de gasto y 0 impresiones. DECIMOSÉPTIMO día consecutivo apagada (0 del 22-nov al 08-dic; último gasto fue $9.07 el 21-nov). Hay más de 20 campañas en ACTIVE (Nueva campaña de Ventas, Campaña de Avatares, Formulario Imagenes, Campaña de tráfico y varias de Mensajes) pero ninguna gasta ni entrega. 17 días sin tráfico = inversión y leads perdidos acumulándose. Revisar HOY saldo/método de pago y el límite de gasto a nivel cuenta."
+        "texto": "REACTIVADA el 09-dic tras 17 días en $0 (último gasto previo $9.07 el 21-nov). Ayer gastó $108.45 con 2,614 impresiones, 101 clics y CTR 3.86%. Solo entrega 'Campaña de tráfico' (74 visitas al perfil de IG a $1.47 c/u). Hook rate 31.1% (apenas sobre el umbral) y retención completa 9% (27 de 300 llegan al 100% del video): el gancho y el cuerpo del video pierden audiencia pronto. Vigilar que la entrega se mantenga estable los próximos días."
       },
       {
         "nivel": "amarillo",
         "doctor": "Dr. Andrei",
-        "texto": "SIN ACTIVIDAD el 08-dic: $0 de gasto y 0 impresiones. No tiene campañas activas con gasto; la cuenta no gasta desde el 03-oct (~2 meses). Confirmar si es pausa intencional o reactivar presupuesto."
+        "texto": "SIN ACTIVIDAD el 09-dic: $0 de gasto y 0 impresiones. La cuenta no gasta desde el 03-oct (~2 meses) y no tiene campañas activas con gasto. Confirmar si es pausa intencional o reactivar presupuesto para dejar de alertar a diario."
       }
     ],
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "Prioridad 1: reactivar la entrega HOY. Van 17 días en $0 pese a más de 20 campañas en ACTIVE. Verificar saldo y método de pago, el límite de gasto a nivel cuenta y la programación/presupuesto de 'Campaña de tráfico' y 'Nueva campaña de Ventas'. Cada día apagada es inversión y leads perdidos."
+        "texto": "La cuenta volvió a entregar: aprovechar el momentum. 'Campaña de tráfico' trae visitas al perfil baratas ($1.47) pero el video pierde retención (solo 9% llega al final). Probar un nuevo gancho en los primeros 3 segundos y vigilar que la entrega no se vuelva a apagar. Además no hay ninguna campaña de mensajes/WhatsApp gastando: sin ese paso el tráfico no se convierte en valoraciones."
       },
       {
         "doctor": "Dr. Andrei",
