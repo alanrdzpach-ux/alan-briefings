@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:16:28-06:00",
+  "updated_at": "2026-12-11T03:16:47-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1564,6 +1564,18 @@
           "cpc": 1.07,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-10",
+          "spend": 172.93,
+          "impressions": 4008,
+          "reach": 3791,
+          "clicks": 180,
+          "cpm": 43.15,
+          "ctr": 4.49,
+          "cpc": 0.96,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -2809,6 +2821,23 @@
               "p25": 300,
               "p100": 27,
               "retencion_completa": 9.0
+            },
+            {
+              "date": "2026-12-10",
+              "spend": 172.93,
+              "resultado": 151,
+              "costo_resultado": 1.15,
+              "impressions": 4008,
+              "clicks": 180,
+              "ctr": 4.49,
+              "frecuencia": 1.06,
+              "link_clicks": 155,
+              "tasa_aterrizaje": null,
+              "plays_3s": 1314,
+              "hook_rate": 32.78,
+              "p25": 495,
+              "p100": 79,
+              "retencion_completa": 15.96
             }
           ]
         },
@@ -4969,6 +4998,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-10",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -6304,27 +6345,27 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "alertas": [
       {
         "nivel": "amarillo",
         "doctor": "Dr. Moreno",
-        "texto": "REACTIVADA el 09-dic tras 17 días en $0 (último gasto previo $9.07 el 21-nov). Ayer gastó $108.45 con 2,614 impresiones, 101 clics y CTR 3.86%. Solo entrega 'Campaña de tráfico' (74 visitas al perfil de IG a $1.47 c/u). Hook rate 31.1% (apenas sobre el umbral) y retención completa 9% (27 de 300 llegan al 100% del video): el gancho y el cuerpo del video pierden audiencia pronto. Vigilar que la entrega se mantenga estable los próximos días."
+        "texto": "Día 2 tras reactivación (09-dic). Entrega estable y en alza: ayer $172.93, 4,008 impresiones, 180 clics, CTR 4.49%, frecuencia 1.06. Solo gasta 'Campaña de tráfico' (151 visitas al perfil de IG a $1.15 c/u, mejor que los $1.47 del 09-dic). Hook rate recuperado a 32.8% y retención completa 16.0% (79 de 495 llegan al 100%). Sin campañas de conversión/mensajes activas con gasto: el tráfico no se está capturando en valoraciones."
       },
       {
         "nivel": "amarillo",
         "doctor": "Dr. Andrei",
-        "texto": "SIN ACTIVIDAD el 09-dic: $0 de gasto y 0 impresiones. La cuenta no gasta desde el 03-oct (~2 meses) y no tiene campañas activas con gasto. Confirmar si es pausa intencional o reactivar presupuesto para dejar de alertar a diario."
+        "texto": "SIN ACTIVIDAD: $0 de gasto y 0 impresiones ayer. La cuenta no gasta desde el 03-oct (~2 meses) y no tiene campañas activas con gasto. Confirmar si es pausa intencional o reactivar presupuesto."
       }
     ],
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "La cuenta volvió a entregar: aprovechar el momentum. 'Campaña de tráfico' trae visitas al perfil baratas ($1.47) pero el video pierde retención (solo 9% llega al final). Probar un nuevo gancho en los primeros 3 segundos y vigilar que la entrega no se vuelva a apagar. Además no hay ninguna campaña de mensajes/WhatsApp gastando: sin ese paso el tráfico no se convierte en valoraciones."
+        "texto": "La campaña de tráfico rinde bien (visita a perfil IG a $1.15, CTR 4.49%, frecuencia solo 1.06). Subir presupuesto gradualmente y activar/encender una campaña de mensajes o WhatsApp para convertir ese tráfico en valoraciones; hoy ninguna campaña de conversión tiene gasto."
       },
       {
         "doctor": "Dr. Andrei",
-        "texto": "Definir estatus de la cuenta: ~2 meses sin gastar (último gasto 03-oct) y sin campañas activas. Si debe operar, reactivar presupuesto en una campaña prioritaria; si es pausa intencional, documentarlo para dejar de alertar a diario."
+        "texto": "Decidir la cuenta: reactivar presupuesto con al menos una campaña o confirmar la pausa. Lleva ~2 meses en $0 sin entrega."
       }
     ]
   }
