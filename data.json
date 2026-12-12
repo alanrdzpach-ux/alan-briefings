@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:16:47-06:00",
+  "updated_at": "2026-12-12T03:17:21-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1576,6 +1576,18 @@
           "cpc": 0.96,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-11",
+          "spend": 170.03,
+          "impressions": 3883,
+          "reach": 3781,
+          "clicks": 170,
+          "cpm": 43.79,
+          "ctr": 4.38,
+          "cpc": 1.0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -2838,6 +2850,23 @@
               "p25": 495,
               "p100": 79,
               "retencion_completa": 15.96
+            },
+            {
+              "date": "2026-12-11",
+              "spend": 170.03,
+              "resultado": 142,
+              "costo_resultado": 1.2,
+              "impressions": 3883,
+              "clicks": 170,
+              "ctr": 4.38,
+              "frecuencia": 1.03,
+              "link_clicks": 144,
+              "tasa_aterrizaje": null,
+              "plays_3s": 1330,
+              "hook_rate": 34.25,
+              "p25": 476,
+              "p100": 66,
+              "retencion_completa": 13.87
             }
           ]
         },
@@ -5010,6 +5039,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-11",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -6345,23 +6386,23 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "alertas": [
       {
         "nivel": "amarillo",
         "doctor": "Dr. Moreno",
-        "texto": "Día 2 tras reactivación (09-dic). Entrega estable y en alza: ayer $172.93, 4,008 impresiones, 180 clics, CTR 4.49%, frecuencia 1.06. Solo gasta 'Campaña de tráfico' (151 visitas al perfil de IG a $1.15 c/u, mejor que los $1.47 del 09-dic). Hook rate recuperado a 32.8% y retención completa 16.0% (79 de 495 llegan al 100%). Sin campañas de conversión/mensajes activas con gasto: el tráfico no se está capturando en valoraciones."
+        "texto": "Día 3 tras reactivación. Entrega estable: ayer $170.03, 3,883 impresiones, 170 clics, CTR 4.38%, frecuencia 1.03. Solo gasta 'Campaña de tráfico' (142 visitas al perfil de IG a $1.20 c/u). Hook rate 34.3% y retención completa 13.9% (66 de 476 llegan al 100%). Sigue SIN campañas de mensajes/conversión activas con gasto: el tráfico a IG no se está capturando en valoraciones."
       },
       {
         "nivel": "amarillo",
         "doctor": "Dr. Andrei",
-        "texto": "SIN ACTIVIDAD: $0 de gasto y 0 impresiones ayer. La cuenta no gasta desde el 03-oct (~2 meses) y no tiene campañas activas con gasto. Confirmar si es pausa intencional o reactivar presupuesto."
+        "texto": "SIN ACTIVIDAD: $0 de gasto y 0 impresiones ayer. La cuenta lleva ~2 meses sin gastar (desde el 03-oct) y no tiene campañas activas con gasto. Confirmar si es pausa intencional o reactivar presupuesto."
       }
     ],
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "La campaña de tráfico rinde bien (visita a perfil IG a $1.15, CTR 4.49%, frecuencia solo 1.06). Subir presupuesto gradualmente y activar/encender una campaña de mensajes o WhatsApp para convertir ese tráfico en valoraciones; hoy ninguna campaña de conversión tiene gasto."
+        "texto": "La campaña de tráfico rinde bien (visita a perfil IG a $1.20, CTR 4.38%, frecuencia solo 1.03). Encender HOY una campaña de mensajes/WhatsApp para convertir esas ~142 visitas diarias en valoraciones; sin campaña de conversión activa el tráfico se desperdicia."
       },
       {
         "doctor": "Dr. Andrei",
