@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:17:54-06:00",
+  "updated_at": "2026-12-14T03:17:13-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1600,6 +1600,18 @@
           "cpc": 1.09,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-13",
+          "spend": 84.27,
+          "impressions": 1930,
+          "reach": 1704,
+          "clicks": 79,
+          "cpm": 43.66,
+          "ctr": 4.09,
+          "cpc": 1.07,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -2896,6 +2908,23 @@
               "p25": 495,
               "p100": 80,
               "retencion_completa": 16.16
+            },
+            {
+              "date": "2026-12-13",
+              "spend": 84.27,
+              "resultado": 57,
+              "costo_resultado": 1.48,
+              "impressions": 1930,
+              "clicks": 79,
+              "ctr": 4.09,
+              "frecuencia": 1.13,
+              "link_clicks": 60,
+              "tasa_aterrizaje": null,
+              "plays_3s": 625,
+              "hook_rate": 32.38,
+              "p25": 252,
+              "p100": 41,
+              "retencion_completa": 16.27
             }
           ]
         },
@@ -5092,6 +5121,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-13",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -6427,27 +6468,27 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "alertas": [
       {
         "nivel": "amarillo",
         "doctor": "Dr. Moreno",
-        "texto": "TENDENCIA NEGATIVA en 'Campaña de tráfico': el costo por visita a IG subió a $1.64 (+28% vs promedio 7d de ~$1.28). Vigilar fatiga del creativo."
+        "texto": "Gasto cayo ~46%: $84.27 ayer vs ~$156 de promedio 7d. La 'Campana de trafico' entrego solo la mitad del presupuesto habitual; revisar limite de presupuesto o entrega del anuncio."
       },
       {
         "nivel": "amarillo",
         "doctor": "Dr. Andrei",
-        "texto": "Cuenta SIN ACTIVIDAD de nuevo ($0 gastado, 0 impresiones). Acumula varios días sin campañas activas: reactivar o confirmar pausa intencional."
+        "texto": "Cuenta SIN ACTIVIDAD ($0 gastado, 0 impresiones). Sin campanas activas desde el 3/oct; reactivar o confirmar que la pausa es intencional."
       }
     ],
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "La única campaña con gasto es tráfico al perfil de IG (105 visitas a $1.64). No hay campañas de mensajes corriendo, así que no se generan conversaciones de WhatsApp. Activar una campaña de mensajes a WhatsApp para capturar valoraciones de Lipoescultura (objetivo CPA $6,450 MXN)."
+        "texto": "La unica campana con gasto es trafico al perfil de IG (57 visitas a $1.48, hook 32%). No hay campanas de mensajes corriendo, asi que no se generan conversaciones de WhatsApp. Activar una campana de mensajes a WhatsApp para capturar valoraciones de Lipoescultura (objetivo CPA $6,450 MXN) y revisar por que el gasto cayo a la mitad."
       },
       {
         "doctor": "Dr. Andrei",
-        "texto": "Reactivar al menos una campaña (mensajes o tráfico); la cuenta lleva días sin gasto y se pierde presencia."
+        "texto": "Reactivar al menos una campana (mensajes o trafico); la cuenta lleva ~2.5 meses sin gasto y se pierde presencia y aprendizaje del algoritmo."
       }
     ]
   }
