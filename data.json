@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:17:13-06:00",
+  "updated_at": "2026-12-15T03:15:56-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1612,6 +1612,18 @@
           "cpc": 1.07,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-14",
+          "spend": 114.17,
+          "impressions": 2763,
+          "reach": 2485,
+          "clicks": 118,
+          "cpm": 41.32,
+          "ctr": 4.27,
+          "cpc": 0.97,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -2925,6 +2937,23 @@
               "p25": 252,
               "p100": 41,
               "retencion_completa": 16.27
+            },
+            {
+              "date": "2026-12-14",
+              "spend": 114.17,
+              "resultado": 77,
+              "costo_resultado": 1.48,
+              "impressions": 2763,
+              "clicks": 118,
+              "ctr": 4.27,
+              "frecuencia": 1.11,
+              "link_clicks": 89,
+              "tasa_aterrizaje": null,
+              "plays_3s": 889,
+              "hook_rate": 32.18,
+              "p25": 469,
+              "p100": 100,
+              "retencion_completa": 21.32
             }
           ]
         },
@@ -5133,6 +5162,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-14",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -6468,13 +6509,8 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "alertas": [
-      {
-        "nivel": "amarillo",
-        "doctor": "Dr. Moreno",
-        "texto": "Gasto cayo ~46%: $84.27 ayer vs ~$156 de promedio 7d. La 'Campana de trafico' entrego solo la mitad del presupuesto habitual; revisar limite de presupuesto o entrega del anuncio."
-      },
       {
         "nivel": "amarillo",
         "doctor": "Dr. Andrei",
@@ -6484,7 +6520,7 @@
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "La unica campana con gasto es trafico al perfil de IG (57 visitas a $1.48, hook 32%). No hay campanas de mensajes corriendo, asi que no se generan conversaciones de WhatsApp. Activar una campana de mensajes a WhatsApp para capturar valoraciones de Lipoescultura (objetivo CPA $6,450 MXN) y revisar por que el gasto cayo a la mitad."
+        "texto": "La unica campana con gasto es trafico al perfil de IG (77 visitas a $1.48 c/u, hook rate 32.2%, CTR 4.27%). No hay campanas de mensajes activas, asi que no se generan conversaciones de WhatsApp ni valoraciones de Lipoescultura (objetivo CPA $6,450 MXN). Activar una campana de mensajes a WhatsApp para capturar valoraciones y empezar a medir CPA real."
       },
       {
         "doctor": "Dr. Andrei",
