@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:09:00-06:00",
+  "updated_at": "2026-12-20T03:09:00-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1660,6 +1660,18 @@
           "cpc": 0.68,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-19",
+          "spend": 89.65,
+          "impressions": 2326,
+          "reach": 2144,
+          "clicks": 113,
+          "cpm": 38.54,
+          "ctr": 4.86,
+          "cpc": 0.79,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -3041,6 +3053,23 @@
               "p25": 732,
               "p100": 227,
               "retencion_completa": 31.01
+            },
+            {
+              "date": "2026-12-19",
+              "spend": 89.65,
+              "resultado": 58,
+              "costo_resultado": 1.55,
+              "impressions": 2326,
+              "clicks": 113,
+              "ctr": 4.86,
+              "frecuencia": 1.08,
+              "link_clicks": 73,
+              "tasa_aterrizaje": null,
+              "plays_3s": 911,
+              "hook_rate": 39.17,
+              "p25": 705,
+              "p100": 224,
+              "retencion_completa": 31.77
             }
           ]
         },
@@ -5297,6 +5326,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-19",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -6632,7 +6673,7 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "alertas": [
       {
         "nivel": "amarillo",
@@ -6643,7 +6684,7 @@
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "Unica campana con gasto: trafico al perfil de IG, 81 visitas a $1.24 c/u (CTR 5.19%, el mas alto de la semana; hook rate 36.4%, retencion 31.0% y frecuencia 1.09, todas saludables; costo por visita bajo de $1.37 a $1.24). Sigue sin campana de mensajes activa, por lo que no hay conversaciones de WhatsApp ni valoraciones de Lipoescultura y el CPA real no es medible. Activar una campana de mensajes a WhatsApp para convertir este buen trafico en valoraciones reales."
+        "texto": "Unica campana con gasto: trafico al perfil de IG, 58 visitas a $1.55 c/u (CTR 4.86%, hook rate 39.17% y retencion 31.77% saludables, frecuencia 1.08 sin saturacion). El costo por visita subio de $1.24 a $1.55 y las visitas bajaron de 81 a 58 con menos gasto ($100 -> $90). Sigue sin campana de mensajes activa: no hay conversaciones de WhatsApp ni valoraciones de Lipoescultura y el CPA real no es medible. Activar una campana de mensajes a WhatsApp para convertir este trafico en valoraciones reales."
       },
       {
         "doctor": "Dr. Andrei",
