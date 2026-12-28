@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:11:20-06:00",
+  "updated_at": "2026-12-28T03:09:00-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1744,6 +1744,18 @@
           "cpc": 0.54,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-27",
+          "spend": 111.63,
+          "impressions": 4309,
+          "reach": 4076,
+          "clicks": 214,
+          "cpm": 25.91,
+          "ctr": 4.97,
+          "cpc": 0.52,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -3244,6 +3256,23 @@
               "p25": 1138,
               "p100": 357,
               "retencion_completa": 31.37
+            },
+            {
+              "date": "2026-12-27",
+              "spend": 111.63,
+              "resultado": 102,
+              "costo_resultado": 1.09,
+              "impressions": 4309,
+              "clicks": 214,
+              "ctr": 4.97,
+              "frecuencia": 1.06,
+              "link_clicks": 134,
+              "tasa_aterrizaje": null,
+              "plays_3s": 1601,
+              "hook_rate": 37.15,
+              "p25": 1395,
+              "p100": 405,
+              "retencion_completa": 29.03
             }
           ]
         },
@@ -5584,6 +5613,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-27",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -6919,7 +6960,7 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "alertas": [
       {
         "nivel": "amarillo",
@@ -6930,11 +6971,11 @@
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "Unica campana con gasto: trafico al perfil de IG, 77 visitas a $1.12 c/u (-21% vs promedio 7d $1.43). Entrega sana: CTR 4.95% (-15.0% vs 7d), hook 40.09%, retencion 31.37%, frecuencia 1.10 (sin saturacion). Gasto $85.95 (-12.8% vs 7d). Falta fondo de embudo: no hay campana de mensajes/WhatsApp activa para convertir esas visitas de perfil en valoraciones; el CPA es solo estimado. Activar una campana de mensajes para medir conversiones reales."
+        "texto": "Unica campana con gasto: trafico al perfil de IG, 102 visitas a $1.09 c/u (-21% vs promedio 7d $1.38). Entrega sana: CTR 4.97% (-12.8% vs 7d), hook 37.15%, retencion 29.03%, frecuencia 1.06 sin saturacion. Mantener presupuesto; empujar el siguiente paso del embudo activando una campana de mensajes/WhatsApp para capturar valoraciones."
       },
       {
         "doctor": "Dr. Andrei",
-        "texto": "Reactivar al menos una campana (mensajes WhatsApp o trafico) o confirmar pausa intencional. Lleva desde octubre sin gasto."
+        "texto": "Cuenta sin actividad. Si la pausa no es intencional, reactivar al menos una campana de mensajes para no perder el flujo de valoraciones."
       }
     ]
   }
