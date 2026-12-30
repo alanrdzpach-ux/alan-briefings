@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:09:00-06:00",
+  "updated_at": "2026-12-30T03:09:00-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1768,6 +1768,18 @@
           "cpc": 0.52,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-29",
+          "spend": 107.85,
+          "impressions": 4049,
+          "reach": 3744,
+          "clicks": 226,
+          "cpm": 26.64,
+          "ctr": 5.58,
+          "cpc": 0.48,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -3302,6 +3314,23 @@
               "p25": 1209,
               "p100": 336,
               "retencion_completa": 27.79
+            },
+            {
+              "date": "2026-12-29",
+              "spend": 107.85,
+              "resultado": 104,
+              "costo_resultado": 1.04,
+              "impressions": 4049,
+              "clicks": 226,
+              "ctr": 5.58,
+              "frecuencia": 1.08,
+              "link_clicks": 138,
+              "tasa_aterrizaje": null,
+              "plays_3s": 1439,
+              "hook_rate": 35.54,
+              "p25": 1050,
+              "p100": 315,
+              "retencion_completa": 30.0
             }
           ]
         },
@@ -5666,6 +5695,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-29",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -7001,22 +7042,22 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "alertas": [
       {
         "nivel": "amarillo",
         "doctor": "Dr. Andrei",
-        "texto": "Cuenta SIN ACTIVIDAD ($0 gastado, 0 impresiones) un dia mas y sin campanas activas. Reactivar al menos una campana de mensajes/WhatsApp o confirmar que la pausa es intencional."
+        "texto": "Cuenta SIN ACTIVIDAD ($0 gastado, 0 impresiones) un dia mas y sin campanas con gasto. Reactivar al menos una campana de mensajes/WhatsApp o confirmar que la pausa es intencional."
       }
     ],
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "Unica campana con gasto: trafico al perfil de IG, 107 visitas a $0.98 c/u (costo por visita a la baja). Entrega sana: CTR 5.10%, hook 36.65%, retencion 27.79%, frecuencia 1.14 sin saturacion. Mantener presupuesto y activar una campana de mensajes/WhatsApp para capturar valoraciones (hoy el CPA es solo estimado por falta de conversaciones reales)."
+        "texto": "Unica campana con gasto: trafico al perfil de IG, 104 visitas a $1.04 c/u. El costo por visita ($1.04) sigue por debajo del promedio 7d ($1.24, -16%), con CTR 5.58%, hook 35.54%, retencion 30.0% y frecuencia 1.08 sin saturacion. Hay margen para subir el presupuesto 15-20% y activar en paralelo una campana de mensajes/WhatsApp (hoy el CPA es solo estimado por falta de conversaciones reales)."
       },
       {
         "doctor": "Dr. Andrei",
-        "texto": "Cuenta sin actividad. Si la pausa no es intencional, reactivar al menos una campana de mensajes para no perder el flujo de valoraciones; si es intencional, confirmarlo para dejar de alertar."
+        "texto": "Cuenta sin actividad otro dia. Si la pausa no es intencional, reactivar al menos una campana de mensajes para no perder el flujo de valoraciones; si es intencional, confirmarlo para dejar de alertar."
       }
     ]
   }
