@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:09:00-06:00",
+  "updated_at": "2027-01-01T03:09:00-06:00",
   "cpa_targets": {
     "Dr. Moreno": {
       "Lipoescultura": 6450,
@@ -1792,6 +1792,18 @@
           "cpc": 0.58,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-31",
+          "spend": 68.84,
+          "impressions": 2743,
+          "reach": 2543,
+          "clicks": 125,
+          "cpm": 25.1,
+          "ctr": 4.56,
+          "cpc": 0.55,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -3360,6 +3372,23 @@
               "p25": 888,
               "p100": 280,
               "retencion_completa": 31.53
+            },
+            {
+              "date": "2026-12-31",
+              "spend": 68.84,
+              "resultado": 61,
+              "costo_resultado": 1.13,
+              "impressions": 2743,
+              "clicks": 125,
+              "ctr": 4.56,
+              "frecuencia": 1.08,
+              "link_clicks": 75,
+              "tasa_aterrizaje": null,
+              "plays_3s": 935,
+              "hook_rate": 34.09,
+              "p25": 671,
+              "p100": 185,
+              "retencion_completa": 27.57
             }
           ]
         },
@@ -5748,6 +5777,18 @@
           "cpc": 0,
           "messages": 0,
           "cpa_est": 0
+        },
+        {
+          "date": "2026-12-31",
+          "spend": 0,
+          "impressions": 0,
+          "reach": 0,
+          "clicks": 0,
+          "cpm": 0,
+          "ctr": 0,
+          "cpc": 0,
+          "messages": 0,
+          "cpa_est": 0
         }
       ],
       "campaigns": [
@@ -7083,22 +7124,22 @@
     "leads": "Leads"
   },
   "briefing": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "alertas": [
       {
         "nivel": "amarillo",
         "doctor": "Dr. Andrei",
-        "texto": "Cuenta SIN ACTIVIDAD ($0 gastado, 0 impresiones) otro dia mas, sin campanas con gasto. Reactivar al menos una campana de mensajes/WhatsApp o confirmar que la pausa es intencional."
+        "texto": "Cuenta SIN ACTIVIDAD ($0 gastado, 0 impresiones) un dia mas, sin campanas con gasto. Reactivar al menos una campana de mensajes/WhatsApp o confirmar que la pausa es intencional."
       }
     ],
     "recomendaciones": [
       {
         "doctor": "Dr. Moreno",
-        "texto": "Unica campana con gasto: trafico al perfil de IG, 75 visitas a $1.23 c/u (costo por visita +2% vs promedio 7d $1.21). CTR 4.69% (vs 7d -13.6%), gasto $91.96 (-9.0% vs 7d), hook 35.33% (sano, >30%), retencion 31.53%, frecuencia 1.07 sin saturacion. El costo por visita subio respecto a los dias previos pero sigue en rango; vigilar manana. Activar en paralelo una campana de mensajes/WhatsApp: hoy no hay conversaciones reales y el CPA es solo estimado (~$97 MXN desde CPC, muy por debajo del objetivo $6,450 de Lipoescultura)."
+        "texto": "Unica campana con gasto: trafico al perfil de IG, 61 visitas a $1.13 c/u (costo por visita -1% vs promedio 7d $1.14, en rango). Gasto $68.84 (-30.6% vs 7d $99.17), CTR 4.56% (-13.6% vs 7d 5.28%), hook 34.09% (sano, >30%), retencion 27.57%, frecuencia 1.08 sin saturacion. El gasto cayo fuerte vs la media semanal (posible limite de presupuesto o menor entrega); revisar que el presupuesto diario y la entrega esten activos. Activar en paralelo una campana de mensajes/WhatsApp: hoy no hay conversaciones reales y el CPA es solo estimado (~$92 MXN desde CPC, muy por debajo del objetivo $6,450 de Lipoescultura)."
       },
       {
         "doctor": "Dr. Andrei",
-        "texto": "Cuenta sin actividad otro dia mas. Si la pausa no es intencional, reactivar una campana de WhatsApp/mensajes con creativos de rinoplastia/armonizacion; si es intencional, confirmarlo para dejar de alertar."
+        "texto": "Cuenta sin actividad un dia mas. Si la pausa no es intencional, reactivar una campana de WhatsApp/mensajes con creativos de rinoplastia/armonizacion; si es intencional, confirmarlo para dejar de alertar."
       }
     ]
   }
